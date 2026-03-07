@@ -56,7 +56,7 @@ export default function DashboardPage() {
     try {
       setLoadState("scanning");
       setError(null);
-      const result = await api.runScan();
+      const result:any = await api.runScan();
       setData({
         instances:   result.instances,
         buckets:     result.buckets,
